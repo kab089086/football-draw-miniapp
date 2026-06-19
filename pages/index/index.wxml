@@ -1,0 +1,36 @@
+<view class="container index-page">
+  <view class="hero-card">
+    <text class="hero-title">{{fullSystemName}}</text>
+    <text class="hero-desc">足球赛事分组、抽签与赛程编排工具</text>
+  </view>
+
+  <view class="entry-actions">
+    <button class="primary-button" bindtap="goCreate">创建赛事</button>
+    <button class="secondary-button" bindtap="goMy">我的赛事</button>
+  </view>
+
+  <view class="card">
+    <text class="section-title">赛事管理工具</text>
+    <view class="feature-row">
+      <text class="feature-dot"></text>
+      <text class="feature-text">创建赛事并录入球队</text>
+    </view>
+    <view class="feature-row">
+      <text class="feature-dot"></text>
+      <text class="feature-text">自动完成分组抽签</text>
+    </view>
+    <view class="feature-row">
+      <text class="feature-dot"></text>
+      <text class="feature-text">生成小组赛单循环赛程</text>
+    </view>
+    <view class="feature-row">
+      <text class="feature-dot"></text>
+      <text class="feature-text">保存本机赛事记录</text>
+    </view>
+  </view>
+
+  <view class="tool-footer">
+    <text class="tool-footer-title">{{serviceToolName}}</text>
+    <text class="tool-footer-text">{{footerNotice}}</text>
+  </view>
+</view>

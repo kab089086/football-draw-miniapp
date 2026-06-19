@@ -1,0 +1,72 @@
+.hero-card {
+  margin-bottom: 24rpx;
+  padding: 34rpx 30rpx;
+  border-radius: 8rpx;
+  border: 1rpx solid #dbeee5;
+  background: #ffffff;
+  color: #163c2e;
+}
+
+.hero-kicker {
+  display: block;
+  color: #10613a;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.hero-title {
+  display: block;
+  margin-top: 14rpx;
+  color: #143b2d;
+  font-size: 40rpx;
+  font-weight: 800;
+  line-height: 1.28;
+}
+
+.hero-desc {
+  display: block;
+  margin-top: 14rpx;
+  color: #586b64;
+  font-size: 28rpx;
+  line-height: 1.5;
+}
+
+.entry-actions {
+  margin-bottom: 24rpx;
+  padding: 22rpx;
+  border-radius: 8rpx;
+  background: #edf7f2;
+}
+
+.entry-actions .primary-button,
+.entry-actions .secondary-button {
+  margin-top: 0;
+}
+
+.entry-actions .secondary-button {
+  margin-top: 18rpx;
+}
+
+.index-page .card {
+  border: 1rpx solid #e1eee8;
+  box-shadow: none;
+}
+
+.feature-row {
+  display: flex;
+  align-items: center;
+  margin-top: 18rpx;
+}
+
+.feature-dot {
+  width: 10rpx;
+  height: 10rpx;
+  margin-right: 16rpx;
+  border-radius: 50%;
+  background: #10613a;
+}
+
+.feature-text {
+  color: #40534c;
+  font-size: 28rpx;
+}

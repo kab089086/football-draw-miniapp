@@ -1,0 +1,42 @@
+.round-block {
+  margin-top: 22rpx;
+}
+
+.round-title {
+  display: block;
+  margin-bottom: 14rpx;
+  color: #10613a;
+  font-size: 27rpx;
+  font-weight: 700;
+}
+
+.schedule-match {
+  display: flex;
+  align-items: center;
+  min-height: 70rpx;
+  margin-bottom: 12rpx;
+  padding: 12rpx;
+  border-radius: 8rpx;
+  background: #f7faf8;
+}
+
+.schedule-team {
+  flex: 1;
+  color: #253730;
+  font-size: 27rpx;
+  text-align: center;
+}
+
+.schedule-vs {
+  width: 72rpx;
+  color: #f2b84b;
+  font-size: 24rpx;
+  font-weight: 800;
+  text-align: center;
+}
+
+.empty-small {
+  padding: 12rpx 0;
+  color: #7a8984;
+  font-size: 26rpx;
+}

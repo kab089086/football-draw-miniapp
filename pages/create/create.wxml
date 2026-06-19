@@ -1,0 +1,36 @@
+<view class="container">
+  <view class="card">
+    <text class="page-title">创建赛事</text>
+    <text class="page-desc">填写赛事基础信息，用于后续球队录入和抽签编排。</text>
+  </view>
+
+  <form bindsubmit="submitForm">
+    <view class="card">
+      <view class="field">
+        <text class="label">赛事名称</text>
+        <input class="input" value="{{name}}" placeholder="例如：青少年足球邀请赛" bindinput="onNameInput" />
+      </view>
+
+      <view class="field">
+        <text class="label">赛制</text>
+        <picker mode="selector" range="{{formats}}" range-key="label" value="{{formatIndex}}" bindchange="onFormatChange">
+          <view class="picker-box">{{currentFormatLabel}}</view>
+        </picker>
+      </view>
+
+      <block wx:if="{{format === 'group'}}">
+        <view class="field">
+          <text class="label">小组数量</text>
+          <input class="input" type="number" value="{{groupCount}}" placeholder="例如：4" bindinput="onGroupCountInput" />
+        </view>
+
+        <view class="field last-field">
+          <text class="label">每组出线数量</text>
+          <input class="input" type="number" value="{{qualifyCount}}" placeholder="例如：2" bindinput="onQualifyCountInput" />
+        </view>
+      </block>
+    </view>
+
+    <button class="primary-button" form-type="submit">保存赛事</button>
+  </form>
+</view>

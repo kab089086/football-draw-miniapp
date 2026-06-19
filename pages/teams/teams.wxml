@@ -1,0 +1,33 @@
+<view class="container">
+  <block wx:if="{{eventInfo}}">
+    <view class="card">
+      <text class="page-title">{{eventInfo.name}}</text>
+      <text class="page-desc">{{eventInfo.formatName}} · 已录入 {{teams.length}} 支球队</text>
+    </view>
+
+    <view class="card">
+      <text class="section-title">单个添加</text>
+      <view class="field">
+        <input class="input" value="{{teamName}}" placeholder="输入球队名称" bindinput="onTeamNameInput" />
+      </view>
+      <button class="secondary-button" bindtap="addTeam">添加球队</button>
+    </view>
+
+    <view class="card">
+      <text class="section-title">批量粘贴</text>
+      <textarea class="textarea" value="{{batchText}}" placeholder="一行一个球队名称" bindinput="onBatchInput"></textarea>
+      <button class="secondary-button" bindtap="addBatchTeams">批量添加球队</button>
+    </view>
+
+    <view class="card">
+      <text class="section-title">球队名单（{{teams.length}}）</text>
+      <view wx:if="{{teams.length === 0}}" class="empty">暂无球队</view>
+      <view wx:for="{{teams}}" wx:key="*this" class="team-row">
+        <text class="team-name">{{index + 1}}. {{item}}</text>
+        <button class="mini-danger" data-index="{{index}}" bindtap="deleteTeam">删除</button>
+      </view>
+    </view>
+
+    <button class="primary-button" bindtap="goDraw">确认球队</button>
+  </block>
+</view>

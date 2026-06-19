@@ -1,0 +1,33 @@
+<view class="container">
+  <block wx:if="{{eventInfo}}">
+    <view class="card">
+      <text class="page-title">小组赛赛程</text>
+      <text class="page-desc">{{eventInfo.name}} · 组内单循环</text>
+    </view>
+
+    <block wx:if="{{hasSchedule}}">
+      <view wx:for="{{schedule}}" wx:key="groupName" class="card">
+        <text class="section-title">{{item.groupName}}</text>
+
+        <view wx:for="{{item.rounds}}" wx:for-item="round" wx:key="roundNo" class="round-block">
+          <text class="round-title">第 {{round.roundNo}} 轮</text>
+          <view wx:if="{{round.matches.length === 0}}" class="empty-small">本轮无比赛</view>
+          <view wx:for="{{round.matches}}" wx:for-item="match" wx:key="matchNo" class="schedule-match">
+            <text class="schedule-team">{{match.home}}</text>
+            <text class="schedule-vs">VS</text>
+            <text class="schedule-team">{{match.away}}</text>
+          </view>
+        </view>
+      </view>
+    </block>
+
+    <view wx:else class="card">
+      <text class="empty">暂无赛程</text>
+    </view>
+
+    <view class="tool-footer">
+      <text class="tool-footer-title">{{serviceToolName}}</text>
+      <text class="tool-footer-text">{{footerNotice}}</text>
+    </view>
+  </block>
+</view>

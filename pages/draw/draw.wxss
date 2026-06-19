@@ -1,0 +1,32 @@
+.info-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64rpx;
+  border-bottom: 1rpx solid #edf1ef;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  color: #60706b;
+  font-size: 28rpx;
+}
+
+.info-value {
+  color: #1f2d2a;
+  font-size: 28rpx;
+  font-weight: 700;
+}
+
+.team-chip {
+  display: inline-flex;
+  margin: 0 14rpx 14rpx 0;
+  padding: 12rpx 18rpx;
+  border-radius: 8rpx;
+  background: #f2f6f4;
+  color: #283b34;
+  font-size: 26rpx;
+}

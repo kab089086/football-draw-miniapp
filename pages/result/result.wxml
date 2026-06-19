@@ -1,0 +1,49 @@
+<view class="container">
+  <block wx:if="{{eventInfo}}">
+    <view class="card">
+      <text class="page-title">{{eventInfo.name}}</text>
+      <text class="page-desc">{{eventInfo.formatName}} 抽签结果</text>
+    </view>
+
+    <block wx:if="{{hasResult}}">
+      <block wx:if="{{isGroup}}">
+        <view wx:for="{{groups}}" wx:key="name" class="card group-card">
+          <view class="group-title-row">
+            <text class="section-title group-title">{{item.name}}</text>
+            <text class="tag">{{item.teams.length}} 支球队</text>
+          </view>
+          <view wx:for="{{item.teams}}" wx:for-item="team" wx:key="*this" class="result-team">
+            <text>{{index + 1}}. {{team}}</text>
+          </view>
+        </view>
+
+        <button wx:if="{{hasSchedule && !isShared}}" class="secondary-button" bindtap="goSchedule">查看赛程</button>
+      </block>
+
+      <block wx:else>
+        <view wx:for="{{matches}}" wx:key="matchNo" class="card match-card">
+          <text class="match-no">第 {{item.matchNo}} 场</text>
+          <view class="match-line">
+            <text class="team-box">{{item.home}}</text>
+            <text class="vs">VS</text>
+            <text class="team-box">{{item.away}}</text>
+          </view>
+          <text wx:if="{{item.isBye}}" class="bye-text">轮空晋级</text>
+        </view>
+      </block>
+
+      <button class="primary-button" bindtap="showShareTip">分享结果</button>
+      <button wx:if="{{!isShared}}" class="secondary-button" bindtap="restartDraw">重新抽签</button>
+      <button wx:if="{{!isShared}}" class="secondary-button" bindtap="goMy">我的赛事</button>
+    </block>
+
+    <view wx:else class="card">
+      <text class="empty">还没有抽签结果</text>
+    </view>
+
+    <view class="tool-footer">
+      <text class="tool-footer-title">{{serviceToolName}}</text>
+      <text class="tool-footer-text">{{footerNotice}}</text>
+    </view>
+  </block>
+</view>

@@ -1,0 +1,36 @@
+.create-button {
+  margin-bottom: 24rpx;
+}
+
+.event-card {
+  position: relative;
+}
+
+.event-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12rpx;
+}
+
+.event-name {
+  flex: 1;
+  padding-right: 18rpx;
+  color: #1f2d2a;
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.event-time {
+  display: block;
+  margin-top: 8rpx;
+  color: #8a9893;
+  font-size: 24rpx;
+}
+
+.event-actions {
+  display: flex;
+  gap: 14rpx;
+  justify-content: flex-end;
+  margin-top: 22rpx;
+}

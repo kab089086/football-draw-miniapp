@@ -1,0 +1,27 @@
+<view class="container">
+  <view class="card">
+    <text class="page-title">我的赛事</text>
+    <text class="page-desc">查看本机已保存的赛事信息、球队名单和抽签结果。</text>
+  </view>
+
+  <button class="primary-button create-button" bindtap="goCreate">创建赛事</button>
+
+  <view wx:if="{{events.length === 0}}" class="card">
+    <text class="empty">暂无赛事</text>
+  </view>
+
+  <view wx:for="{{events}}" wx:key="id" class="card event-card" data-id="{{item.id}}" bindtap="openEvent">
+    <view class="event-title-row">
+      <text class="event-name">{{item.name}}</text>
+      <text class="tag">{{item.statusText}}</text>
+    </view>
+    <text class="meta">{{item.formatText}} · {{item.teamCount}} 支球队</text>
+    <text class="event-time">更新于 {{item.updatedAt}}</text>
+
+    <view class="event-actions">
+      <button wx:if="{{item.status === 'drawn'}}" class="mini-button" data-id="{{item.id}}" catchtap="goResult">结果</button>
+      <button class="mini-button" data-id="{{item.id}}" catchtap="goTeams">球队</button>
+      <button class="mini-danger" data-id="{{item.id}}" catchtap="deleteEvent">删除</button>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,35 @@
+<view class="container">
+  <block wx:if="{{eventInfo}}">
+    <view class="card">
+      <text class="page-title">抽签确认</text>
+      <text class="page-desc">{{eventInfo.name}} · {{eventInfo.formatName}}</text>
+    </view>
+
+    <view class="card">
+      <text class="section-title">赛事信息</text>
+      <view class="info-row">
+        <text class="info-label">球队数量</text>
+        <text class="info-value">{{teams.length}} 支</text>
+      </view>
+      <block wx:if="{{eventInfo.format === 'group'}}">
+        <view class="info-row">
+          <text class="info-label">小组数量</text>
+          <text class="info-value">{{eventInfo.groupCount}} 组</text>
+        </view>
+        <view class="info-row">
+          <text class="info-label">每组出线</text>
+          <text class="info-value">{{eventInfo.qualifyCount}} 支</text>
+        </view>
+      </block>
+    </view>
+
+    <view class="card">
+      <text class="section-title">球队名单</text>
+      <view wx:for="{{teams}}" wx:key="*this" class="team-chip">
+        <text>{{index + 1}}. {{item}}</text>
+      </view>
+    </view>
+
+    <button class="primary-button" bindtap="startDraw">开始抽签</button>
+  </block>
+</view>

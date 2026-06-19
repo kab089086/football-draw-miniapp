@@ -1,0 +1,19 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/create/create",
+    "pages/teams/teams",
+    "pages/draw/draw",
+    "pages/result/result",
+    "pages/schedule/schedule",
+    "pages/my/my"
+  ],
+  "window": {
+    "navigationBarTitleText": "高体赛事",
+    "navigationBarBackgroundColor": "#10613a",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f5f7f6"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

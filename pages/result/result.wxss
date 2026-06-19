@@ -1,0 +1,63 @@
+.group-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10rpx;
+}
+
+.group-title {
+  margin-bottom: 0;
+}
+
+.result-team {
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #edf1ef;
+  color: #283b34;
+  font-size: 28rpx;
+}
+
+.result-team:last-child {
+  border-bottom: none;
+}
+
+.match-card {
+  text-align: center;
+}
+
+.match-no {
+  display: block;
+  margin-bottom: 20rpx;
+  color: #60706b;
+  font-size: 26rpx;
+}
+
+.match-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.team-box {
+  flex: 1;
+  min-height: 72rpx;
+  padding: 16rpx;
+  border-radius: 8rpx;
+  background: #f2f6f4;
+  color: #1f2d2a;
+  font-size: 28rpx;
+  font-weight: 700;
+}
+
+.vs {
+  width: 76rpx;
+  color: #f2b84b;
+  font-size: 24rpx;
+  font-weight: 800;
+}
+
+.bye-text {
+  display: block;
+  margin-top: 16rpx;
+  color: #10613a;
+  font-size: 26rpx;
+}
